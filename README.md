@@ -1,0 +1,1 @@
+# meegle_japan_zipcode_plugin

@@ -1,0 +1,20 @@
+{
+  "name": "meego-postal-plugin",
+{
+  "name": "meego-postal-plugin",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "lpm start",
+    "build": "lpm build",
+    "release": "lpm release"
+  },
+  "keywords": [
+    "meego",
+    "plugin",
+    "postal",
+    "japan",
+    "address"
+    "lookup",
+    "search"
+  ]
+}

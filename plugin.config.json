@@ -1,0 +1,15 @@
+{
+  "siteDomain": "https://project.larksuite.com",
+  "pluginId": "MII_AF03C24d8E2420CE",
+  "pluginSecret": "6b77b5c852fa5a40795c4e727db0af717ae2d6bb13bf25d1a7ab5d974001bde759fdc07afcefdddd3b30ae94bc214d0e",
+  "resources": [
+    {
+      "id": "control_web_z9dvra",
+      "entry": "./src/features/control_web_z9dvra/index.tsx"
+    },
+    {
+      "id": "control_mobile_z9dvra",
+      "entry": "./src/features/control_mobile_z9dvra/index.tsx"
+    }
+  ]
+}
